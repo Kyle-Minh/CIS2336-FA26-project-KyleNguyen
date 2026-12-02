@@ -1,0 +1,24 @@
+{
+  "name": "uhsl-student-center-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express backend for the UH Sugar Land Student Center website (room booking).",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "express",
+    "nodejs",
+    "room-booking",
+    "cis2336"
+  ],
+  "author": "Kyle Nguyen <KDNGUY60@cougarnet.uh.edu>",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
