@@ -1,0 +1,10 @@
+# Installed packages — recreated with "npm install", never commit these
+node_modules/
+
+# Booking data created when the server runs (changes on every booking)
+data/bookings.json
+
+# Logs / OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
